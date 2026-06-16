@@ -19,9 +19,6 @@
    
     // Redirigir al frontcontroller
     $servidor = $_SESSION['servidor'];
-    header("Location:$servidor/servicios/controladores/frontcontroller.php");
-
+    header("Location:$servidor/servicios/controladores/frontcontroller.php");  
     
-    
-
 ?>
